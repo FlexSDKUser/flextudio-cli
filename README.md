@@ -20,14 +20,12 @@ CLI 는 비밀번호를 받지도 저장하지도 않습니다.
 macOS · Linux:
 
 ```bash
-mkdir -p ~/flextudio && cd ~/flextudio
 curl -fsSL https://github.com/FlexSDKUser/flextudio-cli/releases/latest/download/install.sh | bash
 ```
 
 Windows (PowerShell, 짧은 경로 권장):
 
 ```powershell
-mkdir C:\flextudio; cd C:\flextudio
 iex ([Text.Encoding]::UTF8.GetString((iwr -useb https://github.com/FlexSDKUser/flextudio-cli/releases/latest/download/install.ps1).RawContentStream.ToArray()))
 ```
 
