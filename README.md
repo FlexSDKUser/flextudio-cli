@@ -15,7 +15,7 @@ CLI 는 비밀번호를 받지도 저장하지도 않습니다.
 
 ## 설치
 
-설치할 폴더를 만들고 그 안에서 실행합니다. **그 폴더 안에만** 설치되고, 폴더 밖에는 아무것도 쓰지 않습니다.
+설치할 폴더에서 실행합니다. **그 폴더 안에만** 설치되고, 폴더 밖에는 아무것도 쓰지 않습니다.
 
 macOS · Linux:
 
@@ -47,10 +47,9 @@ outputs/             화면설계서·API 명세·보고서·내보낸 메타 �
 
 ## 쓰기
 
-Claude Code 로:
+설치한 폴더에서 Claude Code 로:
 
 ```bash
-cd ~/flextudio
 claude          # 처음 한 번 '이 폴더를 신뢰하는지' 확인이 뜨면 Yes
 ```
 
@@ -77,7 +76,7 @@ claude          # 처음 한 번 '이 폴더를 신뢰하는지' 확인이 뜨�
 ## 지우기
 
 ```bash
-cd ~/flextudio && ./.flextudio-cli/app/uninstall.sh        # Windows: .\.flextudio-cli\app\uninstall.cmd
+./.flextudio-cli/app/uninstall.sh        # 설치한 폴더에서 · Windows: .\.flextudio-cli\app\uninstall.cmd
 ```
 
 브라우저를 닫고 설치한 것만 지웁니다. `outputs/` 와 폴더 안의 다른 파일은 남깁니다.
