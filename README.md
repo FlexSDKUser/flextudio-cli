@@ -86,12 +86,12 @@ flextudio-cli list                     # 작업 폴더 목록 (어디서든)
 ## 업데이트
 
 ```bash
-./flextudio-cli --json update --check     # 새 버전이 있는지만
-./flextudio-cli --json update             # 최신으로 (--version X.Y.Z 로 고정)
+flextudio-cli --json update --check     # 새 버전이 있는지만
+flextudio-cli --json update             # 최신으로 (--version X.Y.Z 로 고정)
 ```
 
-명령이 끝난 뒤 새 버전 설치가 이어집니다. 프로그램이 한 곳이라 init 한 다른 작업 폴더도 함께 바뀝니다. 로그인·상태·`outputs/` 는 그대로입니다. 끝나면 Claude Code 세션을 새로 엽니다.
-0.0.2 까지(폴더마다 설치)에서 업데이트하면 이 구조로 옮깁니다 — 폴더 안 프로그램만 지우고 로그인·상태·`outputs/`·작업 파일은 남깁니다.
+작업 폴더 안에서 실행합니다. 명령이 끝난 뒤 새 버전 설치가 이어집니다. 프로그램이 한 곳이라 init 한 다른 작업 폴더도 함께 바뀝니다. 로그인·상태·`outputs/` 는 그대로입니다. 끝나면 Claude Code 세션을 새로 엽니다.
+0.0.2 까지(폴더마다 설치)는 아직 `flextudio-cli` 명령이 없으니 작업 폴더에서 `./flextudio-cli --json update` 로 올립니다. 이때 이 구조로 옮깁니다 — 폴더 안 프로그램만 지우고 로그인·상태·`outputs/`·작업 파일은 남깁니다.
 어느 작업 폴더에서든 서버 작업이 도는 중이면 업데이트하지 않습니다. `doctor` 도 하루 한 번 새 버전을 알려 줍니다 (`FLEXTUDIO_CLI_NO_UPDATE_CHECK=1` 이면 묻지 않음).
 
 ## 지우기
